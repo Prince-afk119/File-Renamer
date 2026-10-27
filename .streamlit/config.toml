@@ -1,0 +1,20 @@
+[theme]
+# The core baseline preset ("light" or "dark")
+base = "dark"
+
+# Main Application Colors
+primaryColor = "#4b6cff"
+backgroundColor = "#24314d"
+secondaryBackgroundColor = "#262730"
+textColor = "#0fadec"
+
+# Typography and Text Colors
+font = "sans serif"
+codeBackgroundColor = "#1e1e1e"
+linkColor = "#1f77b4"
+
+# Borders and Layout
+borderColor = "#ece1e1"
+baseRadius = "8px"
+buttonRadius = "4px"
+showWidgetBorder = true
