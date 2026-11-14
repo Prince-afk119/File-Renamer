@@ -33,7 +33,7 @@ def renamer():
             new_path = os.path.join(folder_path, Show_Name +  " Season " + str(Season) + " Episode " + str(episode) + ".mp4")
             if not os.path.exists(new_path):
                 st.session_state.rename_history.append((old_path, new_path))
-                st.write(f"{i} -> {Show_Name} {Season} episode {episode}")
+                st.write(f"{i} -> {Show_Name} Season {Season} Episode {episode}")
                 os.rename(old_path, new_path)
             else:
                 st.write(f"Skipping {i}, destination already exists")
