@@ -1,6 +1,7 @@
 import os
 import streamlit as st
 
+st.set_page_config(page_title="File-Renamer",page_icon="📂",layout="wide")
 st.title("File Renamer",help="this only renames files named getvid,getvid(1) etc")
 st.header("Warning: This will rename all files in the folder",help="its undoable as long as the window hasnt been closed")
 
